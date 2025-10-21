@@ -1,0 +1,343 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\opilane\\source\\repos\\11-ORM\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{70272904-C502-4B75-948A-0B8E8F1E8D3F}|11-ORM.csproj|c:\\users\\opilane\\source\\repos\\11-orm\\controllers\\arvecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70272904-C502-4B75-948A-0B8E8F1E8D3F}|11-ORM.csproj|solutionrelative:controllers\\arvecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70272904-C502-4B75-948A-0B8E8F1E8D3F}|11-ORM.csproj|c:\\users\\opilane\\source\\repos\\11-orm\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{70272904-C502-4B75-948A-0B8E8F1E8D3F}|11-ORM.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70272904-C502-4B75-948A-0B8E8F1E8D3F}|11-ORM.csproj|c:\\users\\opilane\\source\\repos\\11-orm\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70272904-C502-4B75-948A-0B8E8F1E8D3F}|11-ORM.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70272904-C502-4B75-948A-0B8E8F1E8D3F}|11-ORM.csproj|c:\\users\\opilane\\source\\repos\\11-orm\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{70272904-C502-4B75-948A-0B8E8F1E8D3F}|11-ORM.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70272904-C502-4B75-948A-0B8E8F1E8D3F}|11-ORM.csproj|c:\\users\\opilane\\source\\repos\\11-orm\\controllers\\tootajadcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70272904-C502-4B75-948A-0B8E8F1E8D3F}|11-ORM.csproj|solutionrelative:controllers\\tootajadcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70272904-C502-4B75-948A-0B8E8F1E8D3F}|11-ORM.csproj|c:\\users\\opilane\\source\\repos\\11-orm\\controllers\\asukohtcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70272904-C502-4B75-948A-0B8E8F1E8D3F}|11-ORM.csproj|solutionrelative:controllers\\asukohtcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70272904-C502-4B75-948A-0B8E8F1E8D3F}|11-ORM.csproj|c:\\users\\opilane\\source\\repos\\11-orm\\models\\maksestaatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70272904-C502-4B75-948A-0B8E8F1E8D3F}|11-ORM.csproj|solutionrelative:models\\maksestaatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70272904-C502-4B75-948A-0B8E8F1E8D3F}|11-ORM.csproj|c:\\users\\opilane\\source\\repos\\11-orm\\models\\kontaktandmed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70272904-C502-4B75-948A-0B8E8F1E8D3F}|11-ORM.csproj|solutionrelative:models\\kontaktandmed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70272904-C502-4B75-948A-0B8E8F1E8D3F}|11-ORM.csproj|c:\\users\\opilane\\source\\repos\\11-orm\\models\\asukoht.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70272904-C502-4B75-948A-0B8E8F1E8D3F}|11-ORM.csproj|solutionrelative:models\\asukoht.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70272904-C502-4B75-948A-0B8E8F1E8D3F}|11-ORM.csproj|c:\\users\\opilane\\source\\repos\\11-orm\\models\\arve.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70272904-C502-4B75-948A-0B8E8F1E8D3F}|11-ORM.csproj|solutionrelative:models\\arve.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70272904-C502-4B75-948A-0B8E8F1E8D3F}|11-ORM.csproj|c:\\users\\opilane\\source\\repos\\11-orm\\controllers\\seadedcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70272904-C502-4B75-948A-0B8E8F1E8D3F}|11-ORM.csproj|solutionrelative:controllers\\seadedcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70272904-C502-4B75-948A-0B8E8F1E8D3F}|11-ORM.csproj|c:\\users\\opilane\\source\\repos\\11-orm\\models\\seade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70272904-C502-4B75-948A-0B8E8F1E8D3F}|11-ORM.csproj|solutionrelative:models\\seade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70272904-C502-4B75-948A-0B8E8F1E8D3F}|11-ORM.csproj|c:\\users\\opilane\\source\\repos\\11-orm\\models\\tarbija.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70272904-C502-4B75-948A-0B8E8F1E8D3F}|11-ORM.csproj|solutionrelative:models\\tarbija.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\opilane\\source\\repos\\11-ORM\\Migrations\\20251021063104_addedInit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20251021063104_addedInit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70272904-C502-4B75-948A-0B8E8F1E8D3F}|11-ORM.csproj|c:\\users\\opilane\\source\\repos\\11-orm\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70272904-C502-4B75-948A-0B8E8F1E8D3F}|11-ORM.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70272904-C502-4B75-948A-0B8E8F1E8D3F}|11-ORM.csproj|c:\\users\\opilane\\source\\repos\\11-orm\\migrations\\20251021061829_initaldb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70272904-C502-4B75-948A-0B8E8F1E8D3F}|11-ORM.csproj|solutionrelative:migrations\\20251021061829_initaldb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70272904-C502-4B75-948A-0B8E8F1E8D3F}|11-ORM.csproj|c:\\users\\opilane\\source\\repos\\11-orm\\migrations\\20251021055825_updatearticle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70272904-C502-4B75-948A-0B8E8F1E8D3F}|11-ORM.csproj|solutionrelative:migrations\\20251021055825_updatearticle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70272904-C502-4B75-948A-0B8E8F1E8D3F}|11-ORM.csproj|c:\\users\\opilane\\source\\repos\\11-orm\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70272904-C502-4B75-948A-0B8E8F1E8D3F}|11-ORM.csproj|solutionrelative:migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70272904-C502-4B75-948A-0B8E8F1E8D3F}|11-ORM.csproj|c:\\users\\opilane\\source\\repos\\11-orm\\models\\article.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70272904-C502-4B75-948A-0B8E8F1E8D3F}|11-ORM.csproj|solutionrelative:models\\article.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\opilane\\source\\repos\\11-ORM\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\opilane\\source\\repos\\11-ORM\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-21T07:34:05.733Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TootajadController.cs",
+              "DocumentMoniker": "C:\\Users\\opilane\\source\\repos\\11-ORM\\Controllers\\TootajadController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TootajadController.cs",
+              "ToolTip": "C:\\Users\\opilane\\source\\repos\\11-ORM\\Controllers\\TootajadController.cs",
+              "RelativeToolTip": "Controllers\\TootajadController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T07:32:03.731Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AsukohtController.cs",
+              "DocumentMoniker": "C:\\Users\\opilane\\source\\repos\\11-ORM\\Controllers\\AsukohtController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AsukohtController.cs",
+              "ToolTip": "C:\\Users\\opilane\\source\\repos\\11-ORM\\Controllers\\AsukohtController.cs",
+              "RelativeToolTip": "Controllers\\AsukohtController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAowA0AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T06:44:31.571Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\opilane\\source\\repos\\11-ORM\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\opilane\\source\\repos\\11-ORM\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-21T05:55:09.613Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\opilane\\source\\repos\\11-ORM\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\opilane\\source\\repos\\11-ORM\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABsAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T05:46:59.626Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Maksestaatus.cs",
+              "DocumentMoniker": "C:\\Users\\opilane\\source\\repos\\11-ORM\\Models\\Maksestaatus.cs",
+              "RelativeDocumentMoniker": "Models\\Maksestaatus.cs",
+              "ToolTip": "C:\\Users\\opilane\\source\\repos\\11-ORM\\Models\\Maksestaatus.cs",
+              "RelativeToolTip": "Models\\Maksestaatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T06:14:44.049Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Kontaktandmed.cs",
+              "DocumentMoniker": "C:\\Users\\opilane\\source\\repos\\11-ORM\\Models\\Kontaktandmed.cs",
+              "RelativeDocumentMoniker": "Models\\Kontaktandmed.cs",
+              "ToolTip": "C:\\Users\\opilane\\source\\repos\\11-ORM\\Models\\Kontaktandmed.cs",
+              "RelativeToolTip": "Models\\Kontaktandmed.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T06:13:55.086Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ArveController.cs",
+              "DocumentMoniker": "C:\\Users\\opilane\\source\\repos\\11-ORM\\Controllers\\ArveController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ArveController.cs",
+              "ToolTip": "C:\\Users\\opilane\\source\\repos\\11-ORM\\Controllers\\ArveController.cs",
+              "RelativeToolTip": "Controllers\\ArveController.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAIwCsAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T06:43:03.834Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Asukoht.cs",
+              "DocumentMoniker": "C:\\Users\\opilane\\source\\repos\\11-ORM\\Models\\Asukoht.cs",
+              "RelativeDocumentMoniker": "Models\\Asukoht.cs",
+              "ToolTip": "C:\\Users\\opilane\\source\\repos\\11-ORM\\Models\\Asukoht.cs",
+              "RelativeToolTip": "Models\\Asukoht.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T06:14:11.393Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Arve.cs",
+              "DocumentMoniker": "C:\\Users\\opilane\\source\\repos\\11-ORM\\Models\\Arve.cs",
+              "RelativeDocumentMoniker": "Models\\Arve.cs",
+              "ToolTip": "C:\\Users\\opilane\\source\\repos\\11-ORM\\Models\\Arve.cs",
+              "RelativeToolTip": "Models\\Arve.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T06:15:37.807Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SeadedController.cs",
+              "DocumentMoniker": "C:\\Users\\opilane\\source\\repos\\11-ORM\\Controllers\\SeadedController.cs",
+              "RelativeDocumentMoniker": "Controllers\\SeadedController.cs",
+              "ToolTip": "C:\\Users\\opilane\\source\\repos\\11-ORM\\Controllers\\SeadedController.cs",
+              "RelativeToolTip": "Controllers\\SeadedController.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAiwDoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T06:39:07.164Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Seade.cs",
+              "DocumentMoniker": "C:\\Users\\opilane\\source\\repos\\11-ORM\\Models\\Seade.cs",
+              "RelativeDocumentMoniker": "Models\\Seade.cs",
+              "ToolTip": "C:\\Users\\opilane\\source\\repos\\11-ORM\\Models\\Seade.cs",
+              "RelativeToolTip": "Models\\Seade.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T06:11:29.682Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "20251021063104_addedInit.cs",
+              "DocumentMoniker": "C:\\Users\\opilane\\source\\repos\\11-ORM\\Migrations\\20251021063104_addedInit.cs",
+              "RelativeDocumentMoniker": "Migrations\\20251021063104_addedInit.cs",
+              "ToolTip": "C:\\Users\\opilane\\source\\repos\\11-ORM\\Migrations\\20251021063104_addedInit.cs",
+              "RelativeToolTip": "Migrations\\20251021063104_addedInit.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T06:31:04.17Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "20251021061829_InitalDB.cs",
+              "DocumentMoniker": "C:\\Users\\opilane\\source\\repos\\11-ORM\\Migrations\\20251021061829_InitalDB.cs",
+              "RelativeDocumentMoniker": "Migrations\\20251021061829_InitalDB.cs",
+              "ToolTip": "C:\\Users\\opilane\\source\\repos\\11-ORM\\Migrations\\20251021061829_InitalDB.cs",
+              "RelativeToolTip": "Migrations\\20251021061829_InitalDB.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAgwKgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T06:18:29.979Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Tarbija.cs",
+              "DocumentMoniker": "C:\\Users\\opilane\\source\\repos\\11-ORM\\Models\\Tarbija.cs",
+              "RelativeDocumentMoniker": "Models\\Tarbija.cs",
+              "ToolTip": "C:\\Users\\opilane\\source\\repos\\11-ORM\\Models\\Tarbija.cs",
+              "RelativeToolTip": "Models\\Tarbija.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T06:14:26.097Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\opilane\\source\\repos\\11-ORM\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\opilane\\source\\repos\\11-ORM\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAwwCYAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T05:48:40.071Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ApplicationDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\opilane\\source\\repos\\11-ORM\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\opilane\\source\\repos\\11-ORM\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeToolTip": "Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T06:02:38.503Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "20251021055825_updateArticle.cs",
+              "DocumentMoniker": "C:\\Users\\opilane\\source\\repos\\11-ORM\\Migrations\\20251021055825_updateArticle.cs",
+              "RelativeDocumentMoniker": "Migrations\\20251021055825_updateArticle.cs",
+              "ToolTip": "C:\\Users\\opilane\\source\\repos\\11-ORM\\Migrations\\20251021055825_updateArticle.cs",
+              "RelativeToolTip": "Migrations\\20251021055825_updateArticle.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA1wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T05:58:26.019Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Article.cs",
+              "DocumentMoniker": "C:\\Users\\opilane\\source\\repos\\11-ORM\\Models\\Article.cs",
+              "RelativeDocumentMoniker": "Models\\Article.cs",
+              "ToolTip": "C:\\Users\\opilane\\source\\repos\\11-ORM\\Models\\Article.cs",
+              "RelativeToolTip": "Models\\Article.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T05:54:05.858Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

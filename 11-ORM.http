@@ -1,0 +1,6 @@
+@_11_ORM_HostAddress = http://localhost:5007
+
+GET {{_11_ORM_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
